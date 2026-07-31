@@ -1,0 +1,95 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 20, 20, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+  animation: overlay-fade-in 0.2s ease both;
+}
+
+.modal-box {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 32px 28px;
+  max-width: 380px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+  animation: modal-pop-in 0.25s ease both;
+}
+
+.modal-question {
+  font-size: 1rem;
+  color: #555;
+  margin: 0 0 8px;
+}
+
+.modal-tenant-name {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #222;
+  margin: 0 0 28px;
+  line-height: 1.4;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.modal-btn {
+  flex: 1;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.modal-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.modal-btn--cancel {
+  background: #f0f0f0;
+  color: #444;
+}
+
+.modal-btn--cancel:hover:not(:disabled) {
+  background: #e2e2e2;
+}
+
+.modal-btn--confirm {
+  background: #2fa84f;
+  color: #fff;
+}
+
+.modal-btn--confirm:hover:not(:disabled) {
+  background: #268a41;
+}
+
+.modal-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@keyframes overlay-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modal-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}

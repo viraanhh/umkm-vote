@@ -1,0 +1,159 @@
+.result-page {
+  min-height: 100vh;
+  padding: 40px 20px 60px;
+  max-width: 720px;
+  margin: 0 auto;
+  animation: page-fade-in 0.35s ease both;
+}
+
+.result-page__header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.result-page__back {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #2fa84f;
+  background: #eaf7ee;
+  padding: 10px 18px;
+  border-radius: 999px;
+  transition: background 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.result-page__back:hover {
+  background: #d9f0e0;
+}
+
+.result-page__title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #222;
+  margin: 0 0 10px;
+}
+
+.result-page__total {
+  font-size: 1rem;
+  color: #555;
+  margin: 0 0 16px;
+}
+
+.result-page__actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.result-page__btn {
+  border: none;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.result-page__btn:active {
+  transform: scale(0.97);
+}
+
+.result-page__btn--refresh {
+  background: #fff6da;
+  color: #8a6d00;
+}
+
+.result-page__btn--refresh:hover {
+  background: #ffedad;
+}
+
+.result-page__btn--reset {
+  background: #fde8e8;
+  color: #c0392b;
+}
+
+.result-page__btn--reset:hover {
+  background: #fbd4d4;
+}
+
+.result-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.result-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  animation: card-fade-in 0.4s ease both;
+}
+
+.result-item__rank {
+  font-size: 1.3rem;
+  font-weight: 800;
+  width: 40px;
+  text-align: center;
+  color: #999;
+  flex-shrink: 0;
+}
+
+.result-item__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.result-item__name {
+  font-weight: 700;
+  color: #222;
+  font-size: 0.98rem;
+}
+
+.result-item__category {
+  font-size: 0.75rem;
+  color: #999;
+}
+
+.result-item__count {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #2fa84f;
+  flex-shrink: 0;
+}
+
+@keyframes page-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes card-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-btn--danger {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.modal-btn--danger:hover {
+  background: #c0392b;
+}

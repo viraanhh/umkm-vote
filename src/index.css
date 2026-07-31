@@ -1,0 +1,45 @@
+:root {
+  --color-yellow: #f4c542;
+  --color-yellow-light: #fff6da;
+  --color-green: #2fa84f;
+  --color-green-dark: #268a41;
+  --color-white: #ffffff;
+  --color-text: #222222;
+  --color-text-muted: #666666;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(
+    180deg,
+    var(--color-yellow-light) 0%,
+    var(--color-white) 320px
+  );
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
