@@ -7,7 +7,7 @@ export const TENANTS = [
   {
     id: '1',
     name: 'Cemilan dan Produk Cimory',
-    category: 'Cemilan & Produk Olahan',
+    category: 'Makanan',
   },
   {
     id: '2',
@@ -17,12 +17,12 @@ export const TENANTS = [
   {
     id: '3',
     name: 'Boru Mochi',
-    category: 'Kue & Jajanan',
+    category: 'Makanan',
   },
   {
     id: '4',
     name: 'Family Pentol',
-    category: 'Makanan Berat',
+    category: 'Makanan',
   },
   {
     id: '5',
@@ -32,17 +32,17 @@ export const TENANTS = [
   {
     id: '6',
     name: 'Es Potong Berkah Barokah',
-    category: 'Minuman & Es',
+    category: 'Minuman',
   },
   {
     id: '7',
     name: 'Warung Mawoot',
-    category: 'Makanan Berat',
+    category: 'Makanan',
   },
   {
     id: '8',
     name: 'Takoyaki Bu Ani',
-    category: 'Makanan & Minuman',
+    category: 'Makanan',
   },
   {
     id: '9',
@@ -62,11 +62,11 @@ export const TENANTS = [
   {
     id: '12',
     name: 'Maklor Cilor Sahabat',
-    category: 'Cemilan',
+    category: 'Makanan',
   },
   {
     id: '13',
     name: 'Bakso Pak Sujatmiko',
-    category: 'Makanan Berat',
+    category: 'Makanan',
   },
 ];
