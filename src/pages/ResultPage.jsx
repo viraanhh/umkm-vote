@@ -14,16 +14,18 @@ export default function ResultPage() {
 
   function loadResults() {
     const votes = getVotes();
+    const totalVotes = getTotalVotes();
 
     const sorted = TENANTS
-      .map((tenant) => ({
-        ...tenant,
-        count: votes[tenant.id] ?? 0,
-      }))
+      .map((tenant) => {
+        const count = votes[tenant.id] ?? 0;
+        const percentage = totalVotes > 0 ? (count / totalVotes) * 100 : 0;
+        return { ...tenant, count, percentage };
+      })
       .sort((a, b) => b.count - a.count);
 
     setRanking(sorted);
-    setTotal(getTotalVotes());
+    setTotal(totalVotes);
   }
 
   function handleConfirmReset() {
@@ -69,18 +71,32 @@ export default function ResultPage() {
       <div className="result-list">
         {ranking.map((tenant, index) => (
           <div key={tenant.id} className="result-item">
-            <div className="result-item__rank">
-              {MEDALS[index] ?? `#${index + 1}`}
-            </div>
-            <div className="result-item__info">
-              <span className="result-item__name">{tenant.name}</span>
-              {tenant.category && (
-                <span className="result-item__category">
-                  {tenant.category}
+            <div className="result-item__top">
+              <div className="result-item__rank">
+                {MEDALS[index] ?? `#${index + 1}`}
+              </div>
+              <div className="result-item__info">
+                <span className="result-item__name">{tenant.name}</span>
+                {tenant.category && (
+                  <span className="result-item__category">
+                    {tenant.category}
+                  </span>
+                )}
+              </div>
+              <div className="result-item__stats">
+                <span className="result-item__count">{tenant.count}</span>
+                <span className="result-item__percentage">
+                  {tenant.percentage.toFixed(1)}%
                 </span>
-              )}
+              </div>
             </div>
-            <div className="result-item__count">{tenant.count}</div>
+
+            <div className="result-item__bar-track">
+              <div
+                className="result-item__bar-fill"
+                style={{ width: `${tenant.percentage}%` }}
+              />
+            </div>
           </div>
         ))}
       </div>
